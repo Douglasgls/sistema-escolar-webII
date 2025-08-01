@@ -1,0 +1,304 @@
+:root {
+  --bg-color: #1e1e2f;
+  --primary-color: #3b82f6; 
+  --card-bg-color: #2a2a45;
+  --text-color: #e0e0e0;
+  --border-color: #4a4a6a;
+  --success-color: #22c55e;
+  --cancel-color: #6b7280;
+}
+
+.alunos-container {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.alunos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.alunos-header h1 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.add-button {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #2563eb;
+}
+
+.add-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.lista-alunos-container {
+  background-color: var(--card-bg-color);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.alunos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.aluno-card {
+  background-color: var(--bg-color);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.aluno-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.aluno-card h3 {
+  margin-top: 0;
+  color: var(--primary-color);
+  font-size: 1.25rem;
+}
+
+.aluno-card p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: var(--text-color);
+  opacity: 0.9;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: var(--card-bg-color);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 700px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.modal-content input {
+    width: 90%;
+    padding: 0.9rem;
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.modal-content input::placeholder {
+    color: #888;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.modal-actions button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-cancel {
+  background-color: var(--cancel-color);
+  color: #fff;
+}
+
+.btn-cancel:hover {
+    background-color: #4b5563;
+}
+
+.btn-save {
+  background-color: var(--success-color);
+  color: #fff;
+}
+
+.btn-save:hover {
+    background-color: #16a34a;
+}
+
+.alunos-table {
+  width: 100%;
+  border-collapse: collapse; /* Remove o espaçamento entre as bordas */
+  color: var(--text-color);
+}
+
+/* Estilo para o cabeçalho da tabela */
+.alunos-table thead tr {
+  background-color: rgba(0, 0, 0, 0.2); /* Fundo sutil para o cabeçalho */
+}
+
+.alunos-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--primary-color);
+}
+
+/* Estilo para as células do corpo da tabela */
+.alunos-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: middle;
+}
+
+/* Efeito de hover nas linhas da tabela */
+.alunos-table tbody tr:hover {
+  background-color: var(--card-bg-color);
+}
+
+/* Célula que contém os botões de ação */
+.actions-cell {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem; /* Espaçamento entre os ícones */
+}
+
+/* Estilo base para os botões de ícone */
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem; /* Tamanho do ícone */
+  color: var(--text-color);
+  opacity: 0.7;
+  transition: opacity 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.icon-btn:hover {
+  opacity: 1;
+  transform: scale(1.2); /* Aumenta o ícone ao passar o mouse */
+}
+
+/* Cores específicas para cada ícone no hover */
+.edit-btn:hover {
+  color: #3b82f6; /* Azul */
+}
+
+.delete-btn:hover {
+  color: #ef4444; /* Vermelho */
+}
+
+.disciplinas-btn:hover {
+  color: #eab308; /* Amarelo/Dourado */
+}
+
+/* Adicionar em AlunosPage.css ou similar */
+
+.modal-content.large {
+  max-width: 800px;
+}
+
+.disciplina-gerenciamento-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.disciplina-gerenciamento-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+}
+
+.disciplina-gerenciamento-item:last-child {
+  border-bottom: none;
+}
+
+.disciplina-gerenciamento-item span {
+  font-size: 1rem;
+}
+
+.btn-alocar, .btn-desalocar {
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-alocar {
+  background-color: #28a745; /* Verde */
+}
+.btn-alocar:hover {
+  background-color: #218838;
+}
+
+.btn-desalocar {
+  background-color: #dc3545; /* Vermelho */
+}
+.btn-desalocar:hover {
+  background-color: #c82333;
+}

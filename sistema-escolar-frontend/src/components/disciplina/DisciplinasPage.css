@@ -1,0 +1,205 @@
+.disciplinas-container {
+  background-color: var(--bg-color); 
+  color: var(--text-color);        
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+
+.disciplinas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color); 
+}
+
+.disciplinas-header h1 {
+  font-size: 2.5rem; 
+  color: #fff;
+}
+
+
+.add-button {
+  background-color: var(--primary-color); 
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #2563eb; 
+}
+
+
+.disciplinas-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--text-color);
+  background-color: var(--card-bg-color); 
+  border-radius: 8px; 
+  overflow: hidden; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.disciplinas-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--primary-color); 
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.disciplinas-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color); 
+  vertical-align: middle;
+}
+
+.disciplinas-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.disciplinas-table tbody tr:hover {
+  background-color: rgba(42, 42, 69, 0.7); 
+}
+
+
+.actions-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  font-size: 1.1rem;
+  color: var(--text-color);
+  opacity: 0.7;
+  transition: opacity 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.icon-btn:hover {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+
+.edit-btn:hover {
+  color: var(--primary-color); 
+}
+
+.delete-btn:hover {
+  color: #ef4444;
+}
+
+
+.form-grid-disciplina {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 0.6rem;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; 
+}
+
+
+.modal-content {
+  background-color: var(--card-bg-color);
+  padding: 2.5rem; 
+  border-radius: 12px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 90%; 
+  max-width: 500px;
+}
+
+
+.form-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; 
+}
+
+.form-modal h2 {
+  text-align: center;
+  margin: 0; 
+  font-size: 1.75rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--text-color);
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.form-input::placeholder {
+  color: #888;
+}
+
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 1rem; 
+  margin-top: 3rem;
+}
+
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-secondary {
+  background-color: var(--cancel-color, #6b7280); 
+  color: #fff;
+}
+.btn-secondary:hover {
+  background-color: #4b5563;
+}
+
+.btn-success {
+  background-color: var(--success-color, #22c55e); 
+  color: #fff;
+}
+.btn-success:hover {
+  background-color: #16a34a;
+}

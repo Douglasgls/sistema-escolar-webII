@@ -1,0 +1,65 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.register-form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 50px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.register-form h2 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 1.8rem;
+}
+
+/* Reutilizando estilos do input-group do Login.css */
+/* Se você não copiou o Login.css, copie as regras para .input-group daqui */
+
+.success-message {
+  color: #d4edda;
+  background-color: rgba(21, 87, 36, 0.3);
+  border: 1px solid rgba(40, 167, 69, 0.4);
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-link p {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.login-link a {
+  color: #4A90E2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.login-link a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
